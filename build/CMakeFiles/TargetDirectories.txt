@@ -1,0 +1,5 @@
+/home/lzabry/Repo/Ls_wc/build/CMakeFiles/scratch.dir
+/home/lzabry/Repo/Ls_wc/build/CMakeFiles/redirect.dir
+/home/lzabry/Repo/Ls_wc/build/CMakeFiles/my_pipe.dir
+/home/lzabry/Repo/Ls_wc/build/CMakeFiles/edit_cache.dir
+/home/lzabry/Repo/Ls_wc/build/CMakeFiles/rebuild_cache.dir

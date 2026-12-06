@@ -1,0 +1,1 @@
+/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++ -Wl,--dependency-file=CMakeFiles/my_pipe.dir/link.d CMakeFiles/my_pipe.dir/src/my_pipe.cpp.o -o my_pipe

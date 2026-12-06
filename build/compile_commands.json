@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/lzabry/Repo/Ls_wc/build",
+  "command": "/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++  -I/home/lzabry/Repo/Ls_wc/include -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/scratch.dir/src/main.cpp.o -c /home/lzabry/Repo/Ls_wc/src/main.cpp",
+  "file": "/home/lzabry/Repo/Ls_wc/src/main.cpp",
+  "output": "CMakeFiles/scratch.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/lzabry/Repo/Ls_wc/build",
+  "command": "/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++  -I/home/lzabry/Repo/Ls_wc/include -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/redirect.dir/src/redirect_w_pipe.cpp.o -c /home/lzabry/Repo/Ls_wc/src/redirect_w_pipe.cpp",
+  "file": "/home/lzabry/Repo/Ls_wc/src/redirect_w_pipe.cpp",
+  "output": "CMakeFiles/redirect.dir/src/redirect_w_pipe.cpp.o"
+},
+{
+  "directory": "/home/lzabry/Repo/Ls_wc/build",
+  "command": "/nix/store/ifybrwbk9v444cbc1nw2w40l7dfkxpjd-gcc-wrapper-16.2.0/bin/g++  -I/home/lzabry/Repo/Ls_wc/include -std=c++23 -Wall -Wextra -Wpedantic -o CMakeFiles/my_pipe.dir/src/my_pipe.cpp.o -c /home/lzabry/Repo/Ls_wc/src/my_pipe.cpp",
+  "file": "/home/lzabry/Repo/Ls_wc/src/my_pipe.cpp",
+  "output": "CMakeFiles/my_pipe.dir/src/my_pipe.cpp.o"
+}
+]

@@ -1,0 +1,25 @@
+1. Starting from the pid == 0 block.
+2. Kind of funny but it works without an error raised.
+
+1. It sais no such file or directory
+2. If we called execvp() without fork(), our original program would be replaced by ls while retaining the same PID. Any code after execvp() would not be executed unless execvp() failed.
+
+1. They they share different pipe.
+2. Because read by default blocks.
+
+1. ls -l > out.txt
+2. Because we need to let the child program know the directed fd. 
+
+1. since the kernel buffer has a fixed size, it cloud happen that ls -l write to buffer, buffer is full, so ls -l blocks, so we never get to the part where we start wc -l. 
+2.  5
+3. total 24
+-rwxr--r-- 1 lzabry users  922 12月  6 09:19 CMakeLists.txt
+-rw-r--r-- 1 lzabry users  660 12月  6 19:59 answers.txt
+-rw-r--r-- 1 lzabry users  141 11月 14 17:20 shell.nix
+drwxr-xr-x 3 lzabry users 4096 12月  6 20:00 build
+drwxr-xr-x 2 lzabry users 4096 12月  6 19:59 src
+drwxr-xr-x 2 lzabry users 4096 11月 29 22:47 include
+
+1.   const pid_t left{
+      spawn({"ls", "-l"}, std::move(pipe.write_end), STDOUT_FILENO)};
+
